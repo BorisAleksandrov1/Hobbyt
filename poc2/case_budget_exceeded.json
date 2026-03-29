@@ -1,0 +1,28 @@
+{
+  "intent": {
+    "intent_id": "intent_002",
+    "max_amount": 120.0,
+    "allowed_categories": [
+      "electronics"
+    ],
+    "requires_human_approval": true,
+    "user_signature": "79e241d6e6de9c6815674085761a9d0102814eadf662b2e4c57b618659657e8d"
+  },
+  "cart": {
+    "cart_id": "cart_002",
+    "parent_intent_id": "intent_002",
+    "items": [
+      {
+        "item_id": "p4",
+        "description": "Headphones",
+        "price": 45.0,
+        "quantity": 3
+      }
+    ],
+    "total_amount": 135.0,
+    "currency": "USD",
+    "expiration": "2026-12-31T23:59:59Z",
+    "merchant_signature": "06c96f2cd456d57603fb9293cd5d5d13ab4efee45b1237c1ff03f917f4502b96",
+    "user_signature": "168e675df4396d9a025b54a2ecd0907efc8d8932ba9155588a6a2bc22cbf7d4b"
+  }
+}

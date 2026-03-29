@@ -1,0 +1,40 @@
+{
+  "name": "Premium Patterns Service",
+  "description": "Premium knitting and crafting patterns protected by a simulated x402 payment challenge.",
+  "version": "1.0.0",
+  "endpoint": "http://127.0.0.1:8001",
+  "resources": [
+    {
+      "path": "/patterns/rare-scarf",
+      "name": "Rare Scarf Pattern",
+      "price": 0.02,
+      "currency": "USDC"
+    },
+    {
+      "path": "/patterns/vintage-sweater",
+      "name": "Vintage Sweater Pattern",
+      "price": 0.05,
+      "currency": "USDC"
+    },
+    {
+      "path": "/patterns/cozy-hat",
+      "name": "Cozy Hat Pattern",
+      "price": 0.01,
+      "currency": "USDC"
+    }
+  ],
+  "payment_protocol": {
+    "name": "x402",
+    "method": "crypto",
+    "accepted_assets": [
+      "USDC"
+    ],
+    "supported_networks": [
+      "Base Sepolia"
+    ]
+  },
+  "contact": {
+    "name": "Boris ALeksandrov",
+    "email": "boris.aleksandrov@example.com"
+  }
+}

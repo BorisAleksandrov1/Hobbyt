@@ -1,0 +1,35 @@
+{
+  "intent": {
+    "intent_id": "intent_001",
+    "max_amount": 150.0,
+    "allowed_categories": [
+      "electronics",
+      "office"
+    ],
+    "requires_human_approval": true,
+    "user_signature": "4505b05dcd510b8c4cce59da4458446fecbfacdd4e834a9ee02cf3801179f241"
+  },
+  "cart": {
+    "cart_id": "cart_001",
+    "parent_intent_id": "intent_001",
+    "items": [
+      {
+        "item_id": "p1",
+        "description": "Wireless Mouse",
+        "price": 25.0,
+        "quantity": 2
+      },
+      {
+        "item_id": "p3",
+        "description": "Notebook",
+        "price": 5.0,
+        "quantity": 3
+      }
+    ],
+    "total_amount": 95.0,
+    "currency": "USD",
+    "expiration": "2026-12-31T23:59:59Z",
+    "merchant_signature": "e989164033e29d0f658b4169d18f1e628dcd138ac384e0e86e01e8dff7d75738",
+    "user_signature": "a5dbdbca4f39063a0bedaeaf6dfc255279fe33989a0887ba282d08ce79da8652"
+  }
+}

@@ -1,0 +1,7 @@
+# anthropic-mcp is intentionally omitted because it is not currently published on PyPI.
+mcp>=1.26.0
+fastapi>=0.135.1
+uvicorn>=0.42.0
+pydantic>=2.12.5
+pytest>=9.0.2
+
